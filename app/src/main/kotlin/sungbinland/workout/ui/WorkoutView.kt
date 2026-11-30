@@ -36,7 +36,7 @@ import sungbinland.workout.haptic.Haptics
 private const val RED_AFTER_MILLIS: Long = 50 * 60_000L
 
 private fun buildWorkoutReminder(): SpannableString {
-  val text = "호흡 리듬, 복압, 견갑/어깨/가슴, 무게중심, 허리/등 신경쓰기"
+  val text = "호흡 리듬, 복압, 견갑/어깨/가슴, 무게중심, 모멘트암, 허리/등 신경쓰기"
   val styledText = SpannableString(text)
   var itemStart = 0
   while (itemStart < text.length) {
